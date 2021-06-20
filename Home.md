@@ -17,6 +17,10 @@ Requires: java8
 </pre>
 
 <pre>
+./mvnw package -DskipTests=true
+</pre>
+
+<pre>
 ./mvnw verify -Plocalstack
 </pre>
 
