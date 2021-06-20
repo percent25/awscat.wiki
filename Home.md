@@ -1,6 +1,7 @@
 Welcome to the awscat wiki!
 
-Requires: java8
+1. java8
+1. https://github.com/localstack/localstack
 
 # maven
 
