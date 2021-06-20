@@ -1,5 +1,7 @@
 Welcome to the awscat wiki!
 
+![example workflow](https://github.com/percent25/awscat/actions/workflows/maven.yml/badge.svg)
+
 1. java8
 1. https://github.com/localstack/localstack
 
