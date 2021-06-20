@@ -20,7 +20,7 @@ Requires: java8
 ./mvnw package -DskipTests=true
 </pre>
 
-## run integration tests against localstack
+## run all integration tests against localstack
 
 <pre>
 ./mvnw verify -Plocalstack
