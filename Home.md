@@ -20,13 +20,13 @@ Requires: java8
 ./mvnw package -DskipTests=true
 </pre>
 
-run integration tests against localstack
+## run integration tests against localstack
 
 <pre>
 ./mvnw verify -Plocalstack
 </pre>
 
-run single integration test against localstack
+## run single integration test against localstack
 
 <pre>
 ./mvnw verify -Plocalstack -Dit.test=awscat.AwsDynamoIT
