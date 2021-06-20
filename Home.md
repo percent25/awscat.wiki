@@ -2,6 +2,28 @@ Welcome to the awscat wiki!
 
 Requires: java8
 
+# maven
+
+<pre>
+./mvnw compile
+</pre>
+
+<pre>
+./mvnw test
+</pre>
+
+<pre>
+./mvnw package
+</pre>
+
+<pre>
+./mvnw verify -Plocalstack
+</pre>
+
+<pre>
+./mvnw verify -Plocalstack -Dit.test=awscat.AwsDynamoIT
+</pre>
+
 # vscode
 
 .vscode/settings.json
