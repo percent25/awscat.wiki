@@ -5,6 +5,12 @@ Welcome to the awscat wiki!
 1. java8
 1. https://github.com/localstack/localstack
 
+# install
+
+<pre>
+pip3 install https://github.com/percent25/awscat/releases/latest/download/awscat.zip
+</pre>
+
 # maven
 
 <pre>
