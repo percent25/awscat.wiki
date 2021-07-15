@@ -47,7 +47,6 @@ pip3 install https://github.com/percent25/awscat/releases/latest/download/awscat
 
 ```js
 {
-    "java.configuration.updateBuildConfiguration": "automatic",
     // for running unit tests from within vscode..
     "java.test.config": {
         "env": {
